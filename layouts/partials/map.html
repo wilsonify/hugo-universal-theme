@@ -1,15 +1,17 @@
 {{ if and .Site.Params.enableGoogleMaps .Site.Params.googleMapsApiKey }}
   {{ if isset .Site.Params "latitude" }}
     {{ if isset .Site.Params "longitude" }}
+        {{ $gmapDirection := printf "%v,%v" .Site.Params.latitude .Site.Params.longitude }}
+        {{ if isset .Site.Params "direction" }}{{ $gmapDirection = .Site.Params.direction }}{{ end }}
         <div class="hidden">
+          <label for="gmap-lat" class="sr-only">Latitude</label>
           <input id="gmap-lat" value="{{ .Site.Params.latitude }}" />
+          <label for="gmap-lng" class="sr-only">Longitude</label>
           <input id="gmap-lng" value="{{ .Site.Params.longitude }}" />
+          <label for="gmap-marker" class="sr-only">Marker image</label>
           <input id="gmap-marker" value="{{ "img/marker.png" | relURL }}" />
-          {{ if isset .Site.Params "direction" }}
-            <input id="gmap-dir" value="{{ .Site.Params.direction }}" />
-          {{ else }}
-            <input id="gmap-dir" value="{{ .Site.Params.latitude }},{{ .Site.Params.longitude }}" />
-          {{ end }}
+          <label for="gmap-dir" class="sr-only">Directions</label>
+          <input id="gmap-dir" value="{{ $gmapDirection }}" />
         </div>
         <div id="map" />
     {{ end }}

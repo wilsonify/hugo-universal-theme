@@ -45,7 +45,7 @@
   visibility: hidden;
 }
 .text-hide {
-  font: 0/0 a;
+  font: 0/0 a, sans-serif;
   color: transparent;
   text-shadow: none;
   background-color: transparent;
@@ -1005,7 +1005,6 @@ fieldset[disabled] .btn-template-primary.active {
 .panel.sidebar-menu ul.popular,
 .panel.sidebar-menu ul.recent {
   list-style: none;
-  padding-left: 0;
   padding: 20px 0;
 }
 .panel.sidebar-menu ul.popular li,
@@ -1063,7 +1062,7 @@ fieldset[disabled] .btn-template-primary.active {
   font-size: 12px;
 }
 .panel.sidebar-menu.with-icons ul.nav li a:after {
-  font-family: 'FontAwesome';
+  font-family: 'FontAwesome', sans-serif;
   content: "\f105";
   position: relative;
   top: 0;
@@ -1260,7 +1259,6 @@ fieldset[disabled] .btn-template-primary.active {
   transition: all 0.2s ease-out;
 }
 .customers .item img:hover {
-  max-width: auto;
   filter: none;
   -webkit-filter: none;
 }
@@ -1456,7 +1454,6 @@ fieldset[disabled] .btn-template-primary.active {
   transition: all 0.2s ease-out;
 }
 .box-simple h3 {
-  font-weight: normal;
   font-size: 18px;
   text-transform: uppercase;
   line-height: 1.5;
@@ -1962,7 +1959,6 @@ fieldset[disabled] .btn-template-primary.active {
   padding-bottom: 40px;
 }
 .packages .best-value .package .package-header {
-  height: 72px;
   padding-top: 17px;
   height: 82px !important;
 }
@@ -2566,7 +2562,7 @@ fieldset[disabled] .btn-template-primary.active {
   overflow: hidden;
 }
 #footer .photostream div a {
-  border: solid 1 px #eeeeee;
+  border: solid 1px #eeeeee;
 }
 #footer .photostream div img {
   -webkit-transition: all 0.2s ease-out;
@@ -2673,7 +2669,6 @@ fieldset[disabled] .btn-template-primary.active {
 .breadcrumb {
   font-family: "Roboto", Helvetica, Arial, sans-serif;
   text-transform: uppercase;
-  background-color: none;
   letter-spacing: 0.08em;
 }
 /* nav */
