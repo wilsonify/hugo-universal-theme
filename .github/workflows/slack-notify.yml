@@ -3,6 +3,8 @@ on: push
 jobs:
   slackNotification:
     name: Slack Notification
+    # Disabled: no SLACK_WEBHOOK secret exists in this repository, so the notification cannot succeed.
+    if: false
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v4
