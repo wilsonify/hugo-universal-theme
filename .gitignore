@@ -1,5 +1,10 @@
 .DS_Store
 public/
+exampleSite/public/
+resources/_gen/
+exampleSite/resources/_gen/
+node_modules/
 npm-debug.log
 /node_modules/*
 exampleSite/.hugo_build.lock
+.hugo_build.lock
